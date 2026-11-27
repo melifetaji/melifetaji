@@ -1,5 +1,18 @@
-<a href="https://melifetaji.com" target="_blank">
-<div align="center" style="background-color: #0E1117;">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=64&pause=1000&color=CCFE53&center=true&vCenter=true&width=800&height=300&lines=Hi%2C+I'm+Meli+Fetaji+%F0%9F%91%8B" alt="Typing header">
-</div>
+<a href="https://melifetaji.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://melifetaji.com/github/banner-dark.png">
+    <img alt="Meli Fetaji, Backend Developer & AI Engineer, Gostivar, North Macedonia" src="https://melifetaji.com/github/banner-light.png" width="100%">
+  </picture>
 </a>
+
+### I build APIs, payment flows and AI features with Node.js.
+
+Recently I worked for a Plug and Play-backed AI code review platform, and on Swiss products for construction, cleaning services and electrical inspection, leading many of the client sessions myself.
+
+On the AI side I work with RAG, LLM routing and multi-agent workflows. On the backend side I spend most of my time on database design, payments and permissions.
+
+**Stack:** Node.js, TypeScript, Express, PostgreSQL, Prisma, pgvector, OpenAI, LangGraph
+
+**Off the clock:** most weekends I'm on my motorbike, looking for the next mountain road. [@melimoto](https://www.youtube.com/@itsmelimoto)
+
+[melifetaji.com](https://melifetaji.com) · [LinkedIn](https://www.linkedin.com/in/melifetaji) · [hello@melifetaji.com](mailto:hello@melifetaji.com)
