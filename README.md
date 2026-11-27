@@ -1,7 +1,7 @@
 <a href="https://melifetaji.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://melifetaji.com/github/readme-dark.jpg">
-    <img alt="Meli Fetaji, Backend Developer & AI Engineer, Gostivar, North Macedonia" src="https://melifetaji.com/github/readme-light.jpg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://melifetaji.com/github/readme2-dark.jpg">
+    <img alt="Meli Fetaji, Backend Developer & AI Engineer, Gostivar, North Macedonia" src="https://melifetaji.com/github/readme2-light.jpg" width="100%">
   </picture>
 </a>
 
